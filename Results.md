@@ -9,7 +9,7 @@ CICIDS17 [1] is splittet on 70% training and 30% testing for DNN, DT, and TB. Ki
 - RAM: 32GB LPDDR5
 - OS: MacOS 26.2
 
-# Replication Results
+# Replication Results for CICIDS17
 
 | Model   | Metric     | Source Paper | Framework Result | Difference (%) |
 |---------|------------|--------------|------------------:|---------------:|
