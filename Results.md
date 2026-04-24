@@ -9,7 +9,8 @@ CICIDS17 [1] is splittet on 70% training and 30% testing for DNN, DT, and TB. Ki
 - RAM: 32GB LPDDR5
 - OS: MacOS 26.2
 
-# Replication Results for CICIDS17
+# Replication Results 
+##CICIDS17
 
 | Model   | Metric     | Source Paper | Framework Result | Difference (%) |
 |---------|------------|--------------|------------------:|---------------:|
@@ -21,6 +22,15 @@ CICIDS17 [1] is splittet on 70% training and 30% testing for DNN, DT, and TB. Ki
 |         | $F1$-Score | 0.0216       | 0.577             | +2571.296 %    |
 | DT      | Accuracy   | -            | 0.999             | -              |
 |         | $F1$-Score | -            | 0.997             | -              |
+
+## KDDCUP 99
+
+| Model | Metric   | Source Paper | Framework Result | Difference (%) |
+|-------|----------|-------------------:|------------------:|---------------:|
+| DNN   | Accuracy | 0.930              | 0.999             | +7.42 %        |
+| DNN   | $F1$-Score | 0.955              | 0.999             | +4.61 %        |
+| DT    | Accuracy | 0.928              | 0.999             | +7.65 %        |
+| DT    | $F1$-Score | 0.953              | 0.999             | +4.87 %        |
 
 
 # Standardized Evaluation
