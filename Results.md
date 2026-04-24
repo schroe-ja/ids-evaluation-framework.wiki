@@ -11,6 +11,18 @@ CICIDS17 [1] is splittet on 70% training and 30% testing for DNN, DT, and TB. Ki
 
 # Replication Results
 
+| Model   | Metric     | Source Paper | Framework Result | Difference (%) |
+|---------|------------|--------------|------------------:|---------------:|
+| TB      | Accuracy   | 0.9986 [49]  | 0.999             | +0.04 %        |
+|         | $F1$-Score   | 0.9980 [49]  | 0.997             | -0.10 %        |
+| DNN     | Accuracy   | 0.9800 [1]   | 0.984             | +0.41 %        |
+|         | $F1$-Score   | 0.9899 [1]   | 0.960             | -3.02 %        |
+| Kitsune | Accuracy   | 0.5540 [1]   | 0.668             | +20.58 %       |
+|         | $F1$-Score   | 0.0216 [1]   | 0.577             | +2571.296 %|
+| DT      | Accuracy   | -            | 0.999             | -              |
+|         | $F1$-Score   | -            | 0.997             | -              |
+
+
 # Standardized Evaluation
 ## Extended Metrics of CICIDS17 Dataset
 
