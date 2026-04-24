@@ -1,6 +1,6 @@
 CICIDS17 [1] is splittet on 70% training and 30% testing for DNN, DT, and TB. Kitsune is trained on 70% benign data, test on 30% benign and 100% attack data. DNN and DT are evaluated on KDD Cup 99 [2]. 
 
-[1] [https://www.unb.ca/cic/datasets/ids-2017.html](https://www.unb.ca/cic/datasets/ids-2017.html) </br>
+[1] [https://www.unb.ca/cic/datasets/ids-2017.html](https://www.unb.ca/cic/datasets/ids-2017.html) <br>
 [2] [https://kdd.ics.uci.edu/databases/kddcup99/kddcup99.html](https://kdd.ics.uci.edu/databases/kddcup99/kddcup99.html)
 
 # Test Environment 
