@@ -13,7 +13,7 @@ CICIDS17 [1] is splittet on 70% training and 30% testing for DNN, DT, and TB. Ki
 # Standardized Evaluation
 ## Extended Metrics of CICIDS17 Dataset
 
-| Model | Precision | Recall | Accuracy | F1-Score | Roc-Auc | MCC |
+| Model | Precision | Recall | Accuracy | $F1$-Score | Roc-Auc | MCC |
 | ----- | --------- | ------ | -------- | -------- | ------- | --- |
 | TB    | 0.997     | 0.996  | 0.999    | 0.997    | 0.999 | 0.996 |
 | DNN   | 0.936     | 0.985  | 0.984    | 0.960    | 0.999 | 0.950 |
