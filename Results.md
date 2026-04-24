@@ -52,3 +52,10 @@ CICIDS17 [1] is splittet on 70% training and 30% testing for DNN, DT, and TB. Ki
 | DNN   | 0.862 | 22481 |
 | Kitsune | 0.076 | 188657 |
 | DT    | 0.980 | 1081 |
+
+| Model   | Test Runtime (s) | Time per data sample (ms) | Throughput (samples/s) |
+|---------|------------------:|---------------------------:|-----------------------:|
+| TB      | 1.832             | 0.00216                    | 463080                 |
+| DNN     | 12.799            | 0.01509                    | 66283                  |
+| Kitsune | 515.805           | 0.41666                    | 2400                   |
+| DT      | 0.344             | 0.000405                   | 2466171                |
