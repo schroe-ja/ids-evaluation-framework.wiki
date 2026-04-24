@@ -22,6 +22,7 @@ CICIDS17 [1] is splittet on 70% training and 30% testing for DNN, DT, and TB. Ki
 
 ## Operational Relevance
 - False Positive Per Volume (FPPV) measures False Positives relative to the volume of analyzed data.
+
 | Model | $C_{ID}$ | FPPV (FP per GB) |
 | ----- | --------- | ------ |
 | TB    | 0.980 | 1081 |
