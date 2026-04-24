@@ -74,3 +74,22 @@ Next to CICIDS17, the following 3 datasets were used for cross-dataset evaluatio
 - CIC-IoT-2023 (IoT-23)
 - CIC-IoT-DIAD-2024 (DIAD-24)
 - DataSense-CIC-IIoT-2025 (DS-25)
+
+| Features               | Features        |
+|------------------------|-----------------|
+| Min Packet Length      | ACK Flag Count  |
+| Max Packet Length      | FIN Flag Count  |
+| Packet Length Mean     | PSH Flag Count  |
+| Packet Length Std      | RST Flag Count  |
+| Flow IAT Mean          | SYN Flag Count  |
+
+### Result Heatmaps
+<img width="1244" height="1132" alt="Screenshot From 2026-04-24 11-30-54" src="https://github.com/user-attachments/assets/48250ae8-5d53-4384-b2b2-7ff6dbc0c577" />
+<img width="1244" height="1132" alt="Screenshot From 2026-04-24 11-31-12" src="https://github.com/user-attachments/assets/7bedd2ce-8bb9-43af-b227-c51ae4600575" />
+
+## Adversarial-Robustness-Evaluation
+### CICIDS17 Dataset
+<img width="1589" height="849" alt="Screenshot From 2026-04-24 11-32-00" src="https://github.com/user-attachments/assets/308b2230-8605-4de3-89b9-b50c68b2897a" />
+### DS-25 Dataset
+<img width="1331" height="713" alt="Screenshot From 2026-04-24 11-33-10" src="https://github.com/user-attachments/assets/632e7c5f-2331-48fb-81d8-2c55e8842b74" />
+
