@@ -4,7 +4,7 @@ CICIDS17 [1] is splittet on 70% training and 30% testing for DNN, DT, and TB. Ki
 [1] [https://www.unb.ca/cic/datasets/ids-2017.html](https://www.unb.ca/cic/datasets/ids-2017.html) <br>
 [2] [https://kdd.ics.uci.edu/databases/kddcup99/kddcup99.html](https://kdd.ics.uci.edu/databases/kddcup99/kddcup99.html)
 
-# Test Environment 
+## Test Environment 
 - CPU: Apple M2 Max - 12 Cores (8E + 4P)
 - RAM: 32GB LPDDR5
 - OS: MacOS 26.2
