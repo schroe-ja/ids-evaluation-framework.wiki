@@ -60,5 +60,4 @@ CICIDS17 [1] is splittet on 70% training and 30% testing for DNN, DT, and TB. Ki
 | Kitsune | 515.805           | 0.41666                    | 2400                   |
 | DT      | 0.344             | 0.000405                   | 2466171                |
 
-![alt](
-<img width="752" height="739" alt="Screenshot From 2026-04-24 11-20-44" src="https://github.com/user-attachments/assets/cf9a64e4-0100-4fdd-a7ab-55604b37603f" />)
+![alt](<img width="752" height="739" alt="Screenshot From 2026-04-24 11-20-44" src="https://github.com/user-attachments/assets/cf9a64e4-0100-4fdd-a7ab-55604b37603f" />)
