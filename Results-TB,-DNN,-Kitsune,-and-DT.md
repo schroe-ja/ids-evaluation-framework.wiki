@@ -62,3 +62,15 @@ CICIDS17 [1] is splittet on 70% training and 30% testing for DNN, DT, and TB. Ki
 
 ![alt](https://github.com/user-attachments/assets/cf9a64e4-0100-4fdd-a7ab-55604b37603f)
 <img width="752" height="739" alt="Screenshot From 2026-04-24 11-24-45" src="https://github.com/user-attachments/assets/db01a3a1-2896-4c52-a8ee-363ad53d4834" />
+
+## Resource Efficiency and Sustainability
+
+<img width="1510" height="775" alt="Screenshot From 2026-04-24 11-26-35" src="https://github.com/user-attachments/assets/d354a2d2-0117-49b7-951f-4cda764820ef" />
+<img width="621" height="613" alt="Screenshot From 2026-04-24 11-27-18" src="https://github.com/user-attachments/assets/8dc4567e-55be-43be-912e-aeb1b9948c84" />
+<img width="1255" height="642" alt="Screenshot From 2026-04-24 11-27-38" src="https://github.com/user-attachments/assets/4b70500f-d05d-4208-86ed-8ac7398d1a51" />
+
+## Cross-Dataset-Evaluation
+Next to CICIDS17, the following 3 datasets were used for cross-dataset evaluation:
+- CIC-IoT-2023 (IoT-23)
+- CIC-IoT-DIAD-2024 (DIAD-24)
+- DataSense-CIC-IIoT-2025 (DS-25)
